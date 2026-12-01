@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <meta name="description" content="Support for Kengai, the off-grid encrypted mesh messenger by InnerG Studios. Texting that works when nothing else does." />
+    <!-- Empty inline icon: stops the browser fetching /favicon.ico, which
+         lives outside the artifact's routes and 404s. -->
+    <link rel="icon" href="data:," />
+    <title>Kengai Support</title>
+    <style>
+      :root {
+        --cream: #F7F5F1;
+        --navy: #1F2333;
+        --ink: #333745;
+        --green: #2E7D5F;
+        --green-dark: #256B51;
+        --rule: #DDD8CC;
+        --soft: #EFECE4;
+      }
+
+      * { box-sizing: border-box; }
+
+      html { -webkit-text-size-adjust: 100%; }
+
+      body {
+        margin: 0;
+        background: var(--cream);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        font-size: 17px;
+        line-height: 1.65;
+      }
+
+      .serif {
+        font-family: Georgia, "Iowan Old Style", "Times New Roman", Times, serif;
+      }
+
+      .page {
+        max-width: 680px;
+        margin: 0 auto;
+        padding: 28px 22px 56px;
+      }
+
+      /* ---------- Header ---------- */
+      .site-header {
+        text-align: center;
+        padding-bottom: 22px;
+        border-bottom: 1px solid var(--rule);
+      }
+
+      .site-header .name {
+        font-family: Georgia, "Iowan Old Style", "Times New Roman", Times, serif;
+        font-size: 26px;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+        color: var(--navy);
+        margin: 0;
+        line-height: 1.2;
+      }
+
+      .site-header .tag {
+        margin: 4px 0 0;
+        font-size: 12.5px;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--green);
+      }
+
+      /* ---------- Title block ---------- */
+      .intro {
+        text-align: center;
+        padding: 30px 0 6px;
+      }
+
+      h1 {
+        font-family: Georgia, "Iowan Old Style", "Times New Roman", Times, serif;
+        font-size: 38px;
+        font-weight: 700;
+        line-height: 1.15;
+        color: var(--navy);
+        margin: 0 0 12px;
+      }
+
+      .lede {
+        font-family: Georgia, "Iowan Old Style", "Times New Roman", Times, serif;
+        font-size: 19px;
+        font-style: italic;
+        line-height: 1.5;
+        color: var(--navy);
+        margin: 0 auto;
+        max-width: 30em;
+      }
+
+      /* ---------- Sections ---------- */
+      section {
+        padding-top: 30px;
+      }
+
+      h2 {
+        font-family: Georgia, "Iowan Old Style", "Times New Roman", Times, serif;
+        font-size: 23px;
+        font-weight: 700;
+        line-height: 1.3;
+        color: var(--navy);
+        margin: 0 0 12px;
+        padding-bottom: 8px;
+        border-bottom: 2px solid var(--soft);
+      }
+
+      p { margin: 0 0 14px; }
+      p:last-child { margin-bottom: 0; }
+
+      a {
+        color: var(--green);
+        text-decoration: underline;
+        text-underline-offset: 2px;
+      }
+      a:hover, a:focus-visible { color: var(--green-dark); }
+
+      strong { color: var(--navy); font-weight: 650; }
+
+      /* ---------- Lists ---------- */
+      ul.ways, ul.states {
+        list-style: none;
+        margin: 0 0 14px;
+        padding: 0;
+      }
+
+      ul.ways li, ul.states li {
+        position: relative;
+        padding: 10px 0 10px 20px;
+        border-bottom: 1px solid var(--soft);
+      }
+      ul.ways li:last-child, ul.states li:last-child { border-bottom: none; }
+
+      ul.ways li::before, ul.states li::before {
+        content: "";
+        position: absolute;
+        left: 2px;
+        top: 21px;
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: var(--green);
+      }
+
+      .label { font-weight: 650; color: var(--navy); }
+
+      /* ---------- Troubleshooting ---------- */
+      .issue {
+        padding: 14px 0;
+        border-bottom: 1px solid var(--soft);
+      }
+      .issue:last-child { border-bottom: none; padding-bottom: 0; }
+      .issue:first-of-type { padding-top: 2px; }
+
+      .issue h3 {
+        font-size: 17px;
+        font-weight: 650;
+        color: var(--navy);
+        margin: 0 0 5px;
+        line-height: 1.4;
+      }
+
+      .issue p { margin: 0; }
+
+      /* ---------- Footer ---------- */
+      footer {
+        margin-top: 44px;
+        padding-top: 20px;
+        border-top: 1px solid var(--rule);
+        text-align: center;
+        font-size: 14px;
+        line-height: 1.6;
+        color: #6B6F7E;
+      }
+
+      @media (max-width: 480px) {
+        body { font-size: 16.5px; }
+        .page { padding: 22px 18px 48px; }
+        h1 { font-size: 32px; }
+        .lede { font-size: 17.5px; }
+        h2 { font-size: 21px; }
+        section { padding-top: 26px; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+
+      <header class="site-header">
+        <p class="name">Kengai</p>
+        <p class="tag">Off-Grid Messenger</p>
+      </header>
+
+      <main>
+        <div class="intro">
+          <h1>Support</h1>
+          <p class="lede">Texting that works when nothing else does. No towers, no Wi-Fi, no servers.</p>
+        </div>
+
+        <section aria-labelledby="how">
+          <h2 id="how">How Kengai works</h2>
+          <p>Kengai sends text messages with no internet. Your message hops phone to phone over Bluetooth and Wi-Fi Direct, through nearby phones running Kengai, until it reaches the person you sent it to. Every message is end-to-end encrypted, so a phone carrying it along the way cannot read it. A message can hop up to 6 phones. The other person needs Kengai too — a message can only hop through phones running the app. Add your people before you head out, while you still have signal to reach them.</p>
+        </section>
+
+        <section aria-labelledby="adding">
+          <h2 id="adding">Adding people</h2>
+          <p>There are three ways to add someone, in Add People:</p>
+          <ul class="ways">
+            <li><span class="label">Nearby</span> — if their phone is close and Kengai is open, they appear and you can add them with a tap.</li>
+            <li><span class="label">QR code, in person</span> — show your code for them to scan, or scan theirs with your camera.</li>
+            <li><span class="label">Invite code</span> — share your code (your word plus a 4-digit number); they type it in, and dashes and capitals don&rsquo;t matter.</li>
+          </ul>
+          <p>If their phone isn&rsquo;t nearby yet, the code is saved and they&rsquo;re added automatically when your phones are near each other. After adding someone, open Verify and compare the shared code on both phones. If the codes match, you&rsquo;re talking to the right person. Tap Mark as verified on both phones.</p>
+        </section>
+
+        <section aria-labelledby="sending">
+          <h2 id="sending">Sending a message</h2>
+          <p>Open a conversation, write your message, and send. You&rsquo;ll see its state honestly:</p>
+          <ul class="states">
+            <li><span class="label">Queued</span> — waiting for a path.</li>
+            <li><span class="label">Hopping</span> — moving phone to phone.</li>
+            <li><span class="label">Delivered</span> — it reached their phone.</li>
+            <li><span class="label">Read</span> — they opened it.</li>
+            <li><span class="label">Stuck</span> — no path found yet; the message stays safe on your phone and sends when a path appears.</li>
+          </ul>
+          <p>Queued messages expire after 3 days. Tap See your message hop in a thread to watch the path a message took.</p>
+        </section>
+
+        <section aria-labelledby="sos">
+          <h2 id="sos">I&rsquo;m OK and SOS</h2>
+          <p>One tap on I&rsquo;m OK or SOS sends a broadcast to the people you choose, with your location, no signal needed. You pick who receives it and how long it stays active. This doesn&rsquo;t call emergency services. If you decline location permission, the broadcast still sends and says your location is unavailable.</p>
+        </section>
+
+        <section aria-labelledby="prep">
+          <h2 id="prep">Before You Head Out</h2>
+          <p>The prep check walks you through getting ready while you still have signal: add far-away people, verify them, and set up your SOS people. Nearby adds work any time, even with no signal — the prep check is for the people you won&rsquo;t be near later.</p>
+        </section>
+
+        <section aria-labelledby="trouble">
+          <h2 id="trouble">If something isn&rsquo;t working</h2>
+
+          <div class="issue">
+            <h3>A message is stuck</h3>
+            <p>There&rsquo;s no path to the person right now. Move closer to other phones running Kengai, or wait — it sends when a path appears. Both phones need Kengai installed and Bluetooth on.</p>
+          </div>
+
+          <div class="issue">
+            <h3>Someone doesn&rsquo;t appear in Nearby</h3>
+            <p>Make sure Kengai is open on both phones and Bluetooth is on. In Settings, check that the mesh radios are on.</p>
+          </div>
+
+          <div class="issue">
+            <h3>Messages stop arriving</h3>
+            <p>Don&rsquo;t force-quit Kengai — swiping it away stops the mesh until you reopen it. The mesh works best with the app open; iOS limits Bluetooth in the background.</p>
+          </div>
+
+          <div class="issue">
+            <h3>An invite code isn&rsquo;t accepted</h3>
+            <p>The number is required; dashes, spaces, and capitals are ignored. If the code is yours, the app will say so. Codes are one-time and expire — generate a fresh one in Add People.</p>
+          </div>
+
+          <div class="issue">
+            <h3>The Verify codes don&rsquo;t match</h3>
+            <p>Don&rsquo;t mark as verified. Re-add the person and compare again. A mismatch can mean the keys didn&rsquo;t exchange cleanly.</p>
+          </div>
+        </section>
+
+        <section aria-labelledby="privacy">
+          <h2 id="privacy">Privacy</h2>
+          <p>Kengai has no accounts and no servers, and collects no data. Your messages are encrypted and stored only on the phones involved. Read the full <a href="privacy.html">Privacy Policy</a>.</p>
+        </section>
+
+        <section aria-labelledby="contact">
+          <h2 id="contact">Contact</h2>
+          <p>Still stuck, or found a bug? Email <a href="mailto:chefashton411@gmail.com">chefashton411@gmail.com</a> and tell us what happened, what phone you&rsquo;re on, and what you expected to see.</p>
+        </section>
+      </main>
+
+      <footer>
+        Kengai — Off-Grid Messenger &middot; InnerG Studios &middot; Stay connected where no connection is found.
+      </footer>
+
+    </div>
+  </body>
+</html>
